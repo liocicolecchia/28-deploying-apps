@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkreact_temp=self.webpackChunkreact_temp||[]).push([[793],{793(t,s,e){e.r(s),e.d(s,{default:()=>l,loader:()=>i});var c=e(324);const n="PostList_list__zl9Ee";var o=e(579);const r=function(t){let s=t.posts;return(0,o.jsx)("ul",{className:n,children:s.map(t=>(0,o.jsx)("li",{children:(0,o.jsx)(c.N_,{to:t.id.toString(),children:t.title})},t.id))})};const l=function(){const t=(0,c.LG)();return(0,o.jsx)(r,{posts:t})};function i(){return fetch("https://jsonplaceholder.typicode.com/posts")}}}]);
+//# sourceMappingURL=793.b3b322d7.chunk.js.map
